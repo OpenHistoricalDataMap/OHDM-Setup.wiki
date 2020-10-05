@@ -7,7 +7,9 @@ You most probably want to test you installation. We need to import example data.
 They are imported with a two step process: 
 
 * Import the data into an intermediate database, see [OSM2Intermediate](https://github.com/OpenHistoricalDataMap/OHDMConverter/wiki/O2I) for details. 
-* Fill OHDM DB with data from intermediate DB, see [Intermediate2OHDM](https://github.com/OpenHistoricalDataMap/OHDMConverter/wiki/I2D) for details. All necessaray tables are created during this process.
+* Fill OHDM DB with data from intermediate DB, see [Intermediate2OHDM](https://github.com/OpenHistoricalDataMap/OHDMConverter/wiki/I2D) for details. 
+
+All tables are created during this process. Just setup PostGIS. OHDMConverter can do the rest.
 
 A little [movie](http://www.ohdm.net/videos/OSM2InterAndInter2OHDM.mkv) shows the whole process.
 
